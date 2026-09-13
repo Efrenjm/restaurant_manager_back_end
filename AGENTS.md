@@ -3,6 +3,8 @@
 Aplica a `backend/`. Lee primero la [guía raíz](../AGENTS.md) y la
 [constitución](../.specify/memory/constitution.md), también al abrir este repositorio directamente.
 
+Consulta la [documentación del backend](docs/README.md) para arquitectura, contratos de API, seguridad y calidad.
+
 ## Contexto y límites
 
 - Go; `go.mod` es la fuente de versiones y dependencias. Incluye Gin y MongoDB Driver v2.
